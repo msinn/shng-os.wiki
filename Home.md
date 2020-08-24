@@ -32,6 +32,8 @@ I think it would be just /mnt (followed by /os/your-os)
 -----
 
 Yes, you are correct about the location of configpath. But this specifies an absolute folder location, so you can reference any folder you wish:
+
 /mnt/os/ for the SD card recovery partition
+
 /tmp/media/sda1/os/ for the USB stick, or anywhere else that is accessible.
 
